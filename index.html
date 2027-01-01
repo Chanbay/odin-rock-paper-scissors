@@ -7,6 +7,22 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <div class="choices">
+      <button data-choice="Rock">Rock</button>
+      <button data-choice="Paper">Paper</button>
+      <button data-choice="Scissors">Scissors</button>
+    </div>
+
+    <div class="result">
+      <p class="scores">
+        Human Score = <span id="human-score-span">0</span>. Computer Score =
+        <span id="computer-score-span">0</span>. Rounds left =
+        <span id="rounds-left"></span>.
+      </p>
+      <p class="result-text"></p>
+      <button id="reset-btn">Reset Game</button>
+    </div>
+
     <script src="script.js"></script>
   </body>
 </html>
